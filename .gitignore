@@ -1,0 +1,16 @@
+# Ignore node modules
+node_modules/
+pb_data
+pocketbase/pb_data
+*.db
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
